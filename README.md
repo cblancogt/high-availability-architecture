@@ -1,6 +1,6 @@
 # High Availability Architecture - RTO/RPO & BCP
 
-C1300S10
+C1300S04
 
 ## Overview
 
